@@ -7,8 +7,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
 
-REPO = 'saltdion/immortalwrt-mt798x-rebase'
-BRANCH = 'codex/build-ax6000'
+REPO = 'mapengfei00099/immortalwrt-mt798x-rebase'
+BRANCH = '25.12'
 START, END = '<!-- firmware-downloads:start -->', '<!-- firmware-downloads:end -->'
 
 
