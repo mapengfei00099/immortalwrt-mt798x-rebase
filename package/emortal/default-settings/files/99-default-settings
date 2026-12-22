@@ -14,6 +14,17 @@ if ! uci -q get system.@imm_init[0].lang > "/dev/null"; then
 	EOF
 fi
 
+# Activate MaoFan once; later theme choices made by the user are preserved.
+if [ -d "/www/luci-static/maofan" ] && ! uci -q get system.@imm_init[0].maofan_theme > "/dev/null"; then
+	uci -q batch <<-EOF
+		set luci.main.mediaurlbase="/luci-static/maofan"
+		commit luci
+
+		set system.@imm_init[0].maofan_theme="1"
+		commit system
+	EOF
+fi
+
 sed -i "/log-facility/d" "/etc/dnsmasq.conf"
 echo "log-facility=/dev/null" >> "/etc/dnsmasq.conf"
 

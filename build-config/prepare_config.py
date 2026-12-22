@@ -23,6 +23,8 @@ def verify(root):
     for key in [TARGET, 'CONFIG_PACKAGE_kmod-mt_wifi', 'CONFIG_PACKAGE_kmod-warp',
                 'CONFIG_PACKAGE_kmod-mediatek_hnat', 'CONFIG_PACKAGE_luci-app-mtwifi-cfg',
                 'CONFIG_PACKAGE_luci-app-autoreboot', 'CONFIG_PACKAGE_luci-app-arpbind',
+                'CONFIG_PACKAGE_luci-theme-maofan', 'CONFIG_PACKAGE_luci-app-maofan',
+                'CONFIG_PACKAGE_maofan-data', 'CONFIG_PACKAGE_maofan-stun',
                 'CONFIG_KERNEL_CGROUP_BPF', 'CONFIG_KERNEL_BPF_STREAM_PARSER',
                 'CONFIG_KERNEL_BPF_EVENTS', 'CONFIG_KERNEL_DEBUG_INFO_BTF',
                 'CONFIG_PACKAGE_kmod-sched-bpf', 'CONFIG_PACKAGE_kmod-xdp-sockets-diag']:
