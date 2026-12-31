@@ -10,7 +10,7 @@
 
 | 发布时间（北京时间） | 固件 | 下载 |
 | --- | --- | --- |
-| 2026-12-27 14:00:24 | AX6000 110M MTK compact 25.12 | [sysupgrade](https://github.com/mapengfei00099/immortalwrt-mt798x-rebase/releases/download/ax6000-mtk-25.12-3b0a2446da18-e2595cad087c/immortalwrt-mediatek-filogic-xiaomi_redmi-router-ax6000-mtkuboot-squashfs-sysupgrade.bin) |
+| 2027-01-01 07:19:00 | AX6000 110M MTK compact 25.12 | [sysupgrade](https://github.com/mapengfei00099/immortalwrt-mt798x-rebase/releases/download/ax6000-mtk-25.12-2d917d0de910-e2595cad087c/immortalwrt-mediatek-filogic-xiaomi_redmi-router-ax6000-mtkuboot-squashfs-sysupgrade.bin) |
 
 <!-- firmware-downloads:end -->
 
